@@ -1,7 +1,9 @@
-Welcome to the WahiawaRobotics wiki!
+# Welcome to the WahiawaRobotics wiki!
 
-Guess the number
-[Guess the Number](https://docs.google.com/document/d/1Ohy1-LjlmoOhCQJjd8FslX0WW2xl0B9UAdwZBk6Rcv4/edit)
+## Project 2: Guess the Number
+
+A Simple game where the user attempts to guess the number that the computer randomly generates.
+[Instructions](https://docs.google.com/document/d/1Ohy1-LjlmoOhCQJjd8FslX0WW2xl0B9UAdwZBk6Rcv4/edit)
 
 [Simple Solution](http://www.codeskulptor.org/#user41_RJDIJtlql42XKSP_29.py): This solution attempts to follow the outline in the project description
 
