@@ -13,7 +13,7 @@ A Simple game where the user attempts to guess the number that the computer rand
 This solution attempts to follow the outline in the project description
 
 ### Solution using an Object
-[CodeSkulptor](http://www.codeskulptor.org/#user41_RJDIJtlql42XKSP_29.py)
+[CodeSkulptor](http://www.codeskulptor.org/#user41_hPPrwgiHoT_20.py)
   
 [GitHub](https://github.com/richardpon/WahiawaRobotics/blob/master/guess_the_number/guess_the_number_object.py)
 
