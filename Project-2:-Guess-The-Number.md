@@ -1,5 +1,5 @@
 
-## Project 2: Guess the Number
+# Project 2: Guess the Number
 
 A Simple game where the user attempts to guess the number that the computer randomly generates.
 [Instructions](https://docs.google.com/document/d/1Ohy1-LjlmoOhCQJjd8FslX0WW2xl0B9UAdwZBk6Rcv4/edit)
