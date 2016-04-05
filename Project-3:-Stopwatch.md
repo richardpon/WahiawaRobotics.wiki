@@ -17,3 +17,9 @@ This solution attempts to follow the outline in the project description. The mos
 This alternate solution attempts to simplify the logic in the format() function. Instead of storing a single global variable that represents the time in tenths of a seconds, it maintains four individual variables, one for each digit of the stopwatch.
 
 The time still increments by one tenth of a second. However, only when the tenths of a second "overflows" does the second increment. This happens when we have 10 tenths of a second. A similar "overflow" happens for incrementing the ten second and minute digits. 
+
+Walkthrough:
+
+![Video Walkthrough](https://github.com/richardpon/WahiawaRobotics/blob/master/stopwatch/stopwatch.gif)
+
+GIF created with [LiceCap](http://www.cockos.com/licecap/)
