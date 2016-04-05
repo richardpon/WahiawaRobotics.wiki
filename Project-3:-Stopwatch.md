@@ -18,7 +18,7 @@ This alternate solution attempts to simplify the logic in the format() function.
 
 The time still increments by one tenth of a second. However, only when the tenths of a second "overflows" does the second increment. This happens when we have 10 tenths of a second. A similar "overflow" happens for incrementing the ten second and minute digits. 
 
-Walkthrough:
+# Walkthrough:
 
 ![Video Walkthrough](https://github.com/richardpon/WahiawaRobotics/blob/master/stopwatch/stopwatch.gif)
 
